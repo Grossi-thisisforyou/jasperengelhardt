@@ -147,7 +147,7 @@ form{display:flex;flex-direction:column;gap:7px}
       </div>
       <div class="boxes">
         <label class="box"><input type="checkbox" name="terms" id="terms" required><span>Yes, I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms and Conditions</a>.*&nbsp;<span style="color:var(--mute);font-size:11.5px">(18+)</span></span></label>
-        <p class="fine">*By booking, I agree to a performance woven from my digital footprint, voice and appearance in the room.</p>
+        <p class="fine">*By booking, I agree to a performance woven from my voice and appearance in the room.</p>
       </div>
       <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
       <button class="book" id="book" type="submit">Book my visit</button>
@@ -186,7 +186,7 @@ const SCHEDULE = {
   closedWeekdays: [6],    // 0 = Sunday ... 6 = Saturday. Saturdays are off.
   slotMinutes: 5,         // a slot is an arrival time; guests stay as long as they like
   perSlot: 6,
-  hours: { open: "12:00", close: "22:00" },
+  hours: { open: "17:00", close: "22:00" },
   special: {},            // e.g. "2026-12-09": { open: "14:00" }
   // Jasper performs at the Armory: from 4 h before curtain until the show ends, times stay
   // bookable with an "artist away" note. Tue to Sat 7 pm, Sun 3 pm, about 4 h, Dec 8 to 20.
@@ -341,7 +341,7 @@ $("#again").onclick = () => {
 
 (function init() {
   const d = days();
-  $("#info").innerHTML = `<b class="addr">${SETTINGS.room.split(",")[0]}, ${SETTINGS.address.split(",")[0]}</b>${dayShort(d[0].date)} to ${dayShort(d[d.length - 1].date)}, 12 to 10 pm · closed Saturdays · stay as long as you like`;
+  $("#info").innerHTML = `<b class="addr">${SETTINGS.room.split(",")[0]}, ${SETTINGS.address.split(",")[0]}</b>${dayShort(d[0].date)} to ${dayShort(d[d.length - 1].date)}, 5 to 10 pm · closed Saturdays · stay as long as you like`;
   for (let i = 1; i <= SETTINGS.maxGroup; i++) $("#guests").add(new Option(String(i), String(i)));
   fillDays();
 })();
