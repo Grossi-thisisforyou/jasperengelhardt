@@ -300,6 +300,11 @@ table.rec tr:first-child td{border-top:1px solid var(--ink)}
 .ij-note img{width:30px;height:30px;border-radius:50%;object-fit:cover;filter:grayscale(1)}
 .ij-note i{font-family:var(--serif);font-size:17px}
 .ij-note small{display:block;opacity:.7;font-size:11.5px}
+.proj p+p{margin-top:.8em}
+.vids{display:flex;gap:14px;margin-top:28px}
+.vids figure{margin:0;flex:0 1 300px;min-width:0}
+.vids video{display:block;width:100%;height:auto;background:#000}
+.vids figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
 </style>
 </head>
 <body>
@@ -501,9 +506,24 @@ table.rec tr:first-child td{border-top:1px solid var(--ink)}
     <p class="lead">Work that starts from research and from machines: a family archive, recorded conversations, small computers and language models that read the room. Made for the black box, the page and the classroom.</p>
 
     <section class="proj">
-      <div class="label">AI-automated performance · 2026, in development</div>
+      <div class="label">AI-automated performance · The New School, Room&nbsp;401, 9–22&nbsp;December 2026</div>
       <h4><i>Infinite Jest</i></h4>
-      <p>A performance about making the performer obsolete. After David Foster Wallace’s novel, whose film is so entertaining that no one can look away, a machine takes over the show: a 2009 Nokia&nbsp;N900 becomes a haptic controller for up to eight channels of video projection, while a Raspberry Pi&nbsp;5 on stage listens, reacts and re-cues the projections in real time, working with large language models. The system reads the room, the day and the audience, so no two performances are alike. Developed in David Carroll’s course <i>Small Linux Devices, Large Language Models</i> at Parsons School of Design, in open collaboration with AI.</p>
+      <p><i>Fabricated proximity, scaling intimacy.</i> A room that performs for whoever walks in. A Raspberry Pi&nbsp;5, a computer the size of a hand, runs the whole show with small language models on the device: it listens, looks, asks and answers, and makes its images and music live from what it hears and sees. The closer the conversation, the more the room gives back. No two visits are alike.</p>
+      <p>Developed in David Carroll’s course <i>Small Linux Devices, Large Language Models</i> at Parsons School of Design, in open collaboration with AI. Open 5 to 10&nbsp;pm, closed Saturdays. <a href="visit.html">Book a visit</a> · <a href="https://github.com/Grossi-thisisforyou/read_the_room/blob/main/docs/how-it-works.md">How it works</a></p>
+      <div class="vids">
+        <figure><video src="img/work/ij/room-01.mp4" poster="img/work/ij/room-01.jpg" width="720" height="1280" muted loop playsinline autoplay controls preload="metadata" aria-label="Visitors in the dark before the projection of a flooded hall"></video><figcaption>In the room, December 2026.</figcaption></figure>
+        <figure><video src="img/work/ij/room-02.mp4" poster="img/work/ij/room-02.jpg" width="720" height="1280" muted loop playsinline autoplay controls preload="metadata" aria-label="The room’s words appear in small type on a dark, clouded projection"></video><figcaption>The room’s words in the projection.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="proj">
+      <div class="label">Live performance system · Isadora · 2026, in development</div>
+      <h4><i>Five Dimensions</i></h4>
+      <p>Four walls of video carry four voices from a family archive that never shared a room; the performer stands in the middle as the fifth. Programmed in Isadora: four channels of projection and a camera that counts the faces in the audience and follows the body, so more people bring in more voices and movement carries the video from wall to wall. Isadora takes its cues over the network, the first link to a Raspberry&nbsp;Pi. Built from the same archive as <i>Never Again. Next Time.</i> <a href="https://github.com/Grossi-thisisforyou/five-dimensions">Code and notes</a></p>
+      <div class="figs">
+        <figure class="w6"><img class="zoom" src="img/work/five-dimensions-1-1600.jpg" data-full="img/work/five-dimensions-1-1600.jpg" alt="A performer moves barefoot before a wall-sized projection of a field at sunset, a large shadow cast across it" width="1600" height="1058" loading="lazy"><figcaption><i>Five Dimensions</i>, first try in the studio, 2026.</figcaption></figure>
+        <figure class="w6"><img class="zoom" src="img/work/five-dimensions-2-1600.jpg" data-full="img/work/five-dimensions-2-1600.jpg" alt="A performer stands before the projected field, holding a small device" width="1600" height="1058" loading="lazy"></figure>
+      </div>
     </section>
 
     <section class="proj">
@@ -767,7 +787,7 @@ table.rec tr:first-child td{border-top:1px solid var(--ink)}
     <div class="bio">
       <p>Jasper Engelhardt is a performance artist and actor based in Berlin and New York. He trained as an actor at Zurich University of the Arts and spent his twenties on screen and stage: a lead as Farim in Jan Bonny’s <i>Polizeiruf&nbsp;110</i>, which brought a Deutscher Schauspielpreis nomination for Best Newcomer in 2019, Hänsel in Netflix’s <i>The Grimm Reality</i>, and Franz Kafka and Thomas Bernhard at Theater der Jugend Wien. He has worked with Wu Tsang at Schauspielhaus Zürich and with Charlotte Brathwaite at La MaMa in New York.</p>
       <p>In museums he performs durational, body-based work. He reperformed Marina Abramović’s <i>Imponderabilia</i>, <i>Luminosity</i> and <i>Nude with Skeleton</i> in her retrospective at Kunsthaus Zürich, and performs in her <i>Balkan Erotic Epic</i> at Park Avenue Armory in December 2026. Earlier he performed in works by Florentina Holzinger and, at Manifesta&nbsp;11, Michel Kessler.</p>
-      <p>His own work spans performance, directing, readings and writing. The solo <i>Berghein</i> (New York, 2026) worked with projection, film and a family archive. <i>Infinite Jest</i>, in development, hands a performance over to a machine that reads the room. His readings of Grimm tales and of his grandmother Helga Gebert’s stories play at GRIMMWELT Kassel until April 2027.</p>
+      <p>His own work spans performance, directing, readings and writing. The solo <i>Berghein</i> (New York, 2026) worked with projection, film and a family archive. <i>Infinite Jest</i> (The New School, December 2026) hands a performance over to a machine that reads the room. His readings of Grimm tales and of his grandmother Helga Gebert’s stories play at GRIMMWELT Kassel until April 2027.</p>
       <p>He is an MFA candidate in Contemporary Theatre and Performance at The New School, supported by the DAAD, and assists the curator Klaus Biesenbach.</p>
     </div>
 
